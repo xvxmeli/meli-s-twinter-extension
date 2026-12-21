@@ -1,7 +1,7 @@
 # <p align="center">  ❄️ Meli's Twinter </p>
 
 <p align="center">
-  <a href="https://github.com/xvxmeli/meli-s-twinter-extension/releases/latest/download/meli-s-twinter.zip">
+  <a href="https://github.com/xvxmeli/meli-s-twinter-extension/releases/download/v0.1.0/Meli.s.twinter.zip">
     <img
       src="https://img.shields.io/badge/DOWNLOAD-DB8BB5?style=for-the-badge&labelColor=DB8BB5"
       alt="DOWNLOAD"
@@ -10,8 +10,8 @@
   </a>
   <br><br>
   <img
-    src="https://img.shields.io/github/downloads/xvxmeli/meli-s-twinter-extension/total?label=downloads&style=flat-square&color=DB8BB5"
-    alt="Total downloads"
+    src="https://img.shields.io/github/downloads/xvxmeli/meli-s-twinter-extension/v0.1.0/Meli.s.twinter.zip?label=downloads&style=flat-square&color=DB8BB5"
+    alt="Downloads"
   >
 </p>
 
