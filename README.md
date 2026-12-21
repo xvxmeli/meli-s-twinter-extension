@@ -1,5 +1,26 @@
 # <p align="center">  ❄️ Meli's Twinter </p>
 
+
+
+
+<p align="center">
+  <a href="https://github.com/xvxmeli/meli-s-twinter-extension/raw/refs/heads/main/Meli%27s%20twinter.zip">
+    <img
+      src="https://img.shields.io/badge/DOWNLOAD-DB8BB5?style=for-the-badge&labelColor=DB8BB5"
+      alt="DOWNLOAD"
+      width="260"
+    >
+  </a>
+  <br><br>
+  <img
+    src="https://img.shields.io/github/downloads/xvxmeli/meli-s-twinter-extension/total?label=downloads&style=flat-square&color=DB8BB5"
+    alt="Downloads"
+  >
+</p>
+
+
+
+
 <p align="center">   <strong>Bring a little winter magic to Twitch.</strong>   <br>   Немного зимней магии для твоего Twitch. ☃️ </p>
 
 **✨ О проекте**
