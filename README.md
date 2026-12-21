@@ -19,9 +19,10 @@
 
 <p align="center">
   <img
-    src="assets/f01f3eec-5ffd-4591-88d5-6e2180a0613d.png"
+    src="assets/twinter_preview.png"
     alt="Meli's Twinter Preview"
     width="100%"
+    style="border-radius: 16px;"
   >
 </p>
 
