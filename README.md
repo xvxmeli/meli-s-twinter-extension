@@ -4,7 +4,7 @@
 
 
 <p align="center">
-  <a href="https://github.com/xvxmeli/meli-s-twinter-extension/raw/refs/heads/main/Meli%27s%20twinter.zip">
+  <a href="https://github.com/xvxmeli/meli-s-twinter-extension/releases/latest/download/meli-s-twinter.zip">
     <img
       src="https://img.shields.io/badge/DOWNLOAD-DB8BB5?style=for-the-badge&labelColor=DB8BB5"
       alt="DOWNLOAD"
@@ -17,6 +17,7 @@
     alt="Downloads"
   >
 </p>
+
 
 
 
