@@ -33,7 +33,7 @@ Meli's Twinter — небольшое браузерное расширение,
 
 
 ### 01. 📥 Скачай расширение
-Скачай последнюю версию **Meli's Twinter** по ссылке [Скачать](https://github.com/xvxmeli/meli-s-twinter-extension/raw/refs/heads/main/Meli%27s%20twinter.zip) или по розовой кнопке сверху и распакуй ZIP-архив в удобное место на компьютере.
+Скачай последнюю версию **Meli's Twinter** по ссылке [Скачать](https://github.com/xvxmeli/meli-s-twinter-extension/releases/tag/v0.1.0) или по розовой кнопке сверху и распакуй ZIP-архив в удобное место на компьютере.
 
 ### 02. 🌐 Открой расширения Chrome
 Перейди по адресу: `chrome://extensions/`
