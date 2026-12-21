@@ -15,12 +15,15 @@
   >
 </p>
 
-
-
-
-
-
 <p align="center">   <strong>Bring a little winter magic to Twitch.</strong>   <br>   Немного зимней магии для твоего Twitch. ☃️ </p>
+
+<p align="center">
+  <img
+    src="assets/winter-preview.png"
+    alt="Meli's Twinter Preview"
+    width="100%"
+  >
+</p>
 
 **✨ О проекте**
 
