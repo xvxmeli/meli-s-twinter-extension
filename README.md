@@ -1,8 +1,5 @@
 # <p align="center">  ❄️ Meli's Twinter </p>
 
-
-
-
 <p align="center">
   <a href="https://github.com/xvxmeli/meli-s-twinter-extension/releases/latest/download/meli-s-twinter.zip">
     <img
@@ -14,9 +11,10 @@
   <br><br>
   <img
     src="https://img.shields.io/github/downloads/xvxmeli/meli-s-twinter-extension/total?label=downloads&style=flat-square&color=DB8BB5"
-    alt="Downloads"
+    alt="Total downloads"
   >
 </p>
+
 
 
 
