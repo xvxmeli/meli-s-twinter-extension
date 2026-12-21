@@ -19,7 +19,7 @@
 
 <p align="center">
   <img
-    src="assets/winter-preview.png"
+    src="assets/f01f3eec-5ffd-4591-88d5-6e2180a0613d.png"
     alt="Meli's Twinter Preview"
     width="100%"
   >
